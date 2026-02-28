@@ -7,7 +7,6 @@ export default defineConfig({
   },
   build: {
     outDir: 'dist',
-    minify: 'terser',
     cssMinify: true,
     target: 'esnext'
   }
